@@ -20,9 +20,10 @@ Plain HTML, CSS and JavaScript, hosted on GitHub Pages.
 
 ## What's inside
 
-- **Tools** with a search box and filters
+- **Skills** with a search box and filters
 - **Projects and experience**
-- **Resumes** to view or download
+- **U3A Labs**, my independent brand (not a registered company yet)
+- **Resume** to download
 - **Contact** links for email, LinkedIn and GitHub
 - **Motion:** a typing headline and a background of waves and particles that follows the cursor
 
@@ -32,8 +33,7 @@ Plain HTML, CSS and JavaScript, hosted on GitHub Pages.
 | :-- | :-- |
 | `index.html` | The whole website, with its styles and scripts inside |
 | `portfolio.html` | The same page at a second address |
-| `*.pdf`, `*.docx` | Resumes to download |
-| `resume_*.html` | Resumes as web pages |
+| `Vedprakash_Meena_Resume.pdf`, `.docx` | The current resume |
 
 ## Run it
 
